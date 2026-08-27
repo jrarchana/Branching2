@@ -1,0 +1,2 @@
+name=punya
+name=priya
